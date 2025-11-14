@@ -1,0 +1,69 @@
+body{
+    background-color:aliceblue;
+}
+.main{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    z-index: -1;
+}
+
+.container{
+    padding: 30px;
+    background-color :black;
+    border-radius:10px 50px 10px 50px;
+    box-shadow: 0px 0px 10px 10px grey;
+}
+.numbers{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+    padding-top: 20px;
+}
+.num{
+    height: 80px;
+    width: 80px;
+    font-size: xx-large;
+    background-color: rgb(1, 23, 27);
+    color: white;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0px 0px 1px 1px rgb(3, 55, 64);
+}
+
+#calc{
+    border: 2px solid white ;
+    width: 86%;
+    background-color: rgb(37, 34, 34);
+    font-size: larger;
+    font-weight: 900;
+    border-radius: 20px;
+    box-shadow: 0px 0px 30px 10px rgb(3, 55, 64);
+     height: 20px;
+     padding:25px;
+     text-align: right;
+     outline: none;
+     color: gray;
+}
+.calc-head{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.head{
+    margin: 0px;
+    border-radius: 20px 20px 0px 0px;
+    height: 40px;
+    box-shadow: 0px 0px 5px 5px black;
+    width: 265px;
+    
+}
+.num:active{
+    border : 2px solid grey;
+    transform: scale(1.0);
+    box-shadow: 0px 0px 2px 2px gray;
+    background-color: black;
+}
+
+
